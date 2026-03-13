@@ -1,0 +1,11 @@
+[t4]
+FileName1=t4.json
+URL1=https://update.googleapis.com/service/update2/json?cup2key=12:2zP4VfY9shdg_BC61_bprElv63oMaplOxPP6WSn8wng&cup2hreq=714cd62bea83b42e496ef5d513ba7c0822057957a90f926b57a72d72b204832e
+Total=1
+RequestHeaderFile=t4_RequestHeader.txt
+RequestBodyFile=t4_RequestBody.txt
+ResponseHeaderFile=t4_ResponseHeader.txt
+ContentType=application/json
+SnapshotXmlFile=snapshot_4.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

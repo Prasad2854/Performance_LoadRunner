@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Date: Mon, 09 Mar 2026 09:04:04 GMT
+Server: Apache/2.2.21 (Win32)
+Expires: Sun, 08 Mar 2026 09:04:04 GMT
+Set-Cookie: MTUserInfo=firstName&Prasad&username&prasadtonge&address2&440022&hash&5&address1&joshi%20wadi%2C%20gopal%20nagar&lastName&Tonge%0A; path=/
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Transfer-Encoding: chunked
+Content-Type: text/html; charset=ISO-8859-1
+

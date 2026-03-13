@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+Content-Security-Policy: script-src 'report-sample' 'none';report-uri https://csp.withgoogle.com/csp/clientupdate-aus/1
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: Mon, 01 Jan 1990 00:00:00 GMT
+Date: Mon, 09 Mar 2026 09:00:28 GMT
+X-Cup-Server-Proof: 3045022100960f0b5e2376eb21f06cba363e268581280d4c47c97246a33675063cbdff4c350220453d6bb9fd9dc9552dfb423221b82e7cbe5550bb711091b60129b00253380e9f:714cd62bea83b42e496ef5d513ba7c0822057957a90f926b57a72d72b204832e
+ETag: W/"3045022100960f0b5e2376eb21f06cba363e268581280d4c47c97246a33675063cbdff4c350220453d6bb9fd9dc9552dfb423221b82e7cbe5550bb711091b60129b00253380e9f:714cd62bea83b42e496ef5d513ba7c0822057957a90f926b57a72d72b204832e"
+Content-Type: application/json; charset=utf-8
+X-Daynum: 7007
+X-Daystart: 7228
+Content-Encoding: gzip
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-XSS-Protection: 1; mode=block
+Server: GSE
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+Transfer-Encoding: chunked
+

@@ -1,0 +1,68 @@
+[
+    {
+        "actionName": "Action",
+        "steps": [
+            {
+                "stepId": "STEP11",
+                "stepName": "Url: WebTours",
+                "infFile": "t1.inf",
+                "time": 1773397149081
+            },
+            {
+                "stepId": "STEP12",
+                "stepName": "Url: header.html",
+                "infFile": "t2.inf",
+                "time": 1773397149137
+            },
+            {
+                "stepId": "STEP13",
+                "stepName": "Url: welcome.pl",
+                "infFile": "t3.inf",
+                "time": 1773397149328
+            },
+            {
+                "stepId": "STEP14",
+                "stepName": "Submit Data: login.pl",
+                "infFile": "t4.inf",
+                "time": 1773397149496
+            },
+            {
+                "stepId": "STEP15",
+                "stepName": "Url: welcome.pl_2",
+                "infFile": "t5.inf",
+                "time": 1773397149711
+            },
+            {
+                "stepId": "STEP16",
+                "stepName": "Submit Data: reservations.pl",
+                "infFile": "t6.inf",
+                "time": 1773397149849
+            },
+            {
+                "stepId": "STEP17",
+                "stepName": "Submit Data: reservations.pl_2",
+                "infFile": "t7.inf",
+                "time": 1773397149993
+            },
+            {
+                "stepId": "STEP18",
+                "stepName": "Submit Data: reservations.pl_3",
+                "infFile": "t8.inf",
+                "time": 1773397150128
+            },
+            {
+                "stepId": "STEP19",
+                "stepName": "Submit Data: reservations.pl_4",
+                "infFile": "t9.inf",
+                "time": 1773397150250
+            },
+            {
+                "stepId": "STEP20",
+                "stepName": "Url: SignOff Button",
+                "infFile": "t10.inf",
+                "time": 1773397150436
+            }
+        ],
+        "transactions": []
+    }
+]
